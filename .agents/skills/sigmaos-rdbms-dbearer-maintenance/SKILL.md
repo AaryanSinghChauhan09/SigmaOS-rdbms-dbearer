@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rdbms-dbearer-maintenance
-description: Maintain SigmaOS-rdbms-dbearer (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-rdbms-dbearer (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-rdbms-dbearer Maintenance & Parity Skill
