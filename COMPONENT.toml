@@ -3,7 +3,7 @@ name = "SigmaOS-rdbms-dbearer"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "> DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem"
 upstream = []
 
 [contract]
