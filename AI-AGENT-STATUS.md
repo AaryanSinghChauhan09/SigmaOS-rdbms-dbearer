@@ -7,11 +7,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-rdbms-dbearer
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem
 - **Implementation:** Rust crate — 1 source file(s), ~171 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix AGENTS.md title component name (2026-12-20)
+- **Last commit:** docs(readme): regenerate from component state + real CLI usage (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
