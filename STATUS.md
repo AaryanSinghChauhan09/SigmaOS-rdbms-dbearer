@@ -63,3 +63,16 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Implement WAL-backed ACID transactions, vectorized query execution, and bounded buffer pools (SQLite/DuckDB pattern).
 2. Add deterministic crash-recovery, lock-contention, and SQL/query fuzzing tests.
 3. Expose clean Arrow/JSON streaming connectors for SigmaOS BI and analytics siblings.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Production`
+- **Next milestone:** Ecosystem integration
+- **Test evidence:** Unit tested (AAA pattern)
+- Declared next milestone: Ecosystem integration
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
