@@ -6,6 +6,10 @@
 - **Tests:** none detected
 - **Provides:** `dbearer-connector`, `universal-query-bridge`
 
+## Status
+
+**consolidated**
+
 ## Next milestone
 
 Ecosystem integration
