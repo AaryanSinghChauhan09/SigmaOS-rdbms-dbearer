@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** dbearer-connector, universal-query-bridge
+- **Provides:** `dbearer-connector`, `universal-query-bridge`
 - **Maturity:** Production
 - **Language:** rust
 
