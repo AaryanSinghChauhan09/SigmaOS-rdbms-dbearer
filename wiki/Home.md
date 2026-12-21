@@ -1,10 +1,10 @@
 # SigmaOS-rdbms-dbearer
 
-No GitHub description is set; component scope remains unclassified
+> DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Overview
 
-`SigmaOS-rdbms-dbearer` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-rdbms-dbearer` — > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

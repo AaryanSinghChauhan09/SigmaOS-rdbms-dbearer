@@ -1,6 +1,6 @@
 # SigmaOS-rdbms-dbearer Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Component contract
 
