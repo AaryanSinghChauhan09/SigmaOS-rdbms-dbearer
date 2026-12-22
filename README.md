@@ -1,6 +1,6 @@
 # SigmaOS-rdbms-dbearer
 
-- **Description:** > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** Universal database client connector supporting PostgreSQL, DuckDB, and Apache Arrow
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 1 source file(s), ~171 non-empty LOC
 - **Tests:** none detected

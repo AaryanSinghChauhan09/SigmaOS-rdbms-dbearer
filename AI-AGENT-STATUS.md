@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-rdbms-dbearer
-- **Description:** > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** Universal database client connector supporting PostgreSQL, DuckDB, and Apache Arrow
 - **Implementation:** Rust — 1 source file(s), ~171 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Production
 - **Tests:** no `tests/` dir · **CI workflows:** 1

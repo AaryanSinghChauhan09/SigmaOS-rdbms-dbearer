@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem.
+- **Description:** Universal database client connector supporting PostgreSQL, DuckDB, and Apache Arrow
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-rdbms-dbearer` · Version `0.1.0` · Kind `database` · Category `Databases`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

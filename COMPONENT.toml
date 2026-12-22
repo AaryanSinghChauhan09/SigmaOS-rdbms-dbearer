@@ -3,7 +3,7 @@ name = "SigmaOS-rdbms-dbearer"
 tier = 3
 stability = "stable"
 language = "rust"
-description = "> DBearer — DB Client — Relational database / data platform integration for SigmaOS. Part of the SigmaOS ecosystem"
+description = "Universal database client connector supporting PostgreSQL, DuckDB, and Apache Arrow"
 upstream = []
 
 [contract]
