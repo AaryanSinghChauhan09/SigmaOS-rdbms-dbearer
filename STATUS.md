@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `dbearer-connector`, `universal-query-bridge`
+- **Provides:** dbearer-connector, universal-query-bridge
 - **Consolidation / Suite Status:** Consolidated into suite `database` (`SigmaOS-database`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present (WARNING: contains unreplaced `$comp` placeholder)
