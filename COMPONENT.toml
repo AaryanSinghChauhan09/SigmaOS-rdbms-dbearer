@@ -4,6 +4,7 @@ tier = 3
 stability = "stable"
 language = "rust"
 description = "Universal database client connector supporting PostgreSQL, DuckDB, and Apache Arrow"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
